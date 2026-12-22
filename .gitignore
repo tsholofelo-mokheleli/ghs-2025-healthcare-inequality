@@ -1,54 +1,72 @@
-
 # ==========================================
 # GHS 2025 Healthcare Inequality Project
-# Track notebooks and project documentation
+# Track only essential research files
 # ==========================================
 
-# Raw and processed datasets
+# Ignore everything by default
+*
+
+# Project documentation and configuration
+!/.gitignore
+!/README.md
+!/requirements*.txt
+!/setup_project.py
+!/LICENSE
+!/pyproject.toml
+!/environment.yml
+
+# Research notebooks
+!/notebooks/
+!/notebooks/*.ipynb
+
+# Research documentation
+!/docs/
+!/docs/**/
+!/docs/**/*.md
+
+# Analysis configuration
+!/config/
+!/config/*.yaml
+!/config/*.yml
+
+# Reusable Python source code
+!/src/
+!/src/**/
+!/src/**/*.py
+
+# Automated tests
+!/tests/
+!/tests/**/
+!/tests/**/*.py
+
+# Always exclude datasets and generated outputs
 data/
+outputs/
 *.csv
 *.parquet
 *.xlsx
 *.xls
 
-# Generated outputs (tables, figures, models)
-outputs/
-
-# Figures and images
-*.png
-*.jpg
-*.jpeg
-*.pdf
-*.svg
-*.webp
-
-# Python cache
+# Jupyter and Python caches
+.ipynb_checkpoints/
 __pycache__/
-*.pyc
-*.pyo
 .pytest_cache/
 
-# Virtual environments
+# Virtual environments and IDE settings
 .venv/
 venv/
 env/
+.vscode/
+.idea/
 
-# Jupyter notebook checkpoints
-.ipynb_checkpoints/
+# Credentials and environment variables
+.env
+.env.*
+*.pem
+*.key
 
-# Temporary files
-*.log
-*.tmp
+# Operating system and temporary files
 .DS_Store
 Thumbs.db
-
-# VS Code local settings
-.vscode/
-
-# Keep notebooks, protocol and configuration
-!*.ipynb
-!*.md
-!*.yaml
-!*.yml
-!*.py
-!*.txt
+*.log
+*.tmp
